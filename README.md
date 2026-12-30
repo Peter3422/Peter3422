@@ -16,12 +16,21 @@ Busco minha primeira oportunidade em tecnologia: desenvolvimento de software, es
 - 💼 LinkedIn: [gabrielmunhozp](https://www.linkedin.com/in/gabrielmunhozp/)
 - 🌐 Portfólio: [portifolio.peterdev.workers.dev](https://portifolio.peterdev.workers.dev) · [GitHub Pages](https://peter3422.github.io/Portifolio/)
 
+## Experiência
+
+### Whiteplas — Aprendiz de Desenvolvimento de Sistemas
+*02/2025 – 12/2025* · Programa de aprendizagem com capacitação em programação, desenvolvimento de software, banco de dados, lógica de programação e fundamentos de engenharia de software.
+
+### Pizza 1999 — Atendente (freelancer, escala 6x1)
+Atendimento ao cliente e apoio à operação da pizzaria, incluindo controle e organização de estoque.
+
 ## Stack
 
 **Backend:** PHP · Laravel · Java · Python · Node.js
 **Frontend:** JavaScript · HTML · CSS · Bootstrap
 **Banco de dados:** MySQL · SQL
-**Ferramentas e ambiente:** Git · GitHub · Linux · WSL · VS Code · Cloudflare
+**Cloud e infraestrutura:** Microsoft Azure · Google Cloud (GCP) · Oracle Cloud (OCI) · Cloudflare · Linux (Ubuntu) · SSH · PowerShell/Bash
+**Ferramentas e ambiente:** Git · GitHub · WSL · VS Code · Android Studio
 **Fundamentos:** POO · C · autenticação e sessões seguras · proteção contra SQL Injection, XSS e CSRF
 
 ## Projetos
@@ -46,9 +55,49 @@ Programas em C da graduação: cadastro, vendas, consultas e estoque com soluç�
 Notebooks e estudos de engenharia de software da graduação.
 **Stack:** Python · Jupyter
 
+### Urna Eletrônica Web
+Aplicação web que simula uma urna eletrônica: cadastro de candidatos e eleitores, autenticação, registro e gerenciamento de votos, apuração automática e CRUD com MySQL.
+**Stack:** PHP · JavaScript · HTML · CSS · MySQL
+
+### Hollow
+Aplicação web full stack de estudo: login e cadastro, CRUD com MySQL, desafios interativos com validação em JavaScript e manipulação do DOM.
+**Stack:** PHP · JavaScript · HTML · CSS · MySQL
+
+### Sistema WMS
+Estudo de sistema de gerenciamento de armazém (Warehouse Management System): estruturação de projeto web e interfaces com Bootstrap.
+**Stack:** PHP · Bootstrap
+
+### Jogo da Velha Mobile
+Aplicativo Android com lógica do jogo e interface gráfica.
+**Stack:** Java · Android
+
+### Laboratório de Interatividade com JavaScript
+Estudos de eventos e manipulação do DOM: animações, elemento seguindo o cursor, sons sincronizados, vídeos e efeitos temporizados.
+**Stack:** JavaScript · HTML · CSS
+
+### Servidor Minecraft em nuvem (OCI)
+Máquina virtual na Oracle Cloud Infrastructure com Linux (Ubuntu), administração via SSH e análise de desempenho e consumo de recursos.
+**Stack:** OCI · Linux · Java
+
 ### [Portfólio pessoal](https://portifolio.peterdev.workers.dev)
 Site pessoal com projetos, formação e contato, publicado no Cloudflare e também no [GitHub Pages](https://peter3422.github.io/Portifolio/).
 **Stack:** HTML · CSS · JavaScript · Cloudflare · GitHub Pages
+
+## Certificações e cursos
+
+- Microsoft Azure Fundamentals (AZ-900)
+- Google Cloud Foundations
+- Google Cloud AI Foundations
+- Implantação de Serviços em Nuvem
+- Implantação de Serviços de Inteligência Artificial em Nuvem
+- Criação de Página Web com Marketing Digital
+- Gestão Empresarial
+- Privacidade e Proteção de Dados (LGPD)
+
+## Idiomas
+
+- **Inglês:** B2 (avançado)
+- **Espanhol:** básico
 
 ## Interesses
 
