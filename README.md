@@ -2,6 +2,9 @@
 
 Desenvolvedor em formação · Santa Bárbara d'Oeste/SP
 
+> 🌎 **English version:** [Resume in English](RESUME-EN.md) · [Portfolio in English](https://peter3422.github.io/Portifolio/en.html)
+> *Systems Analysis and Development student at FATEC (afternoon shift, expected 2028), Systems Development Technician (SENAI, 2025). Main project: DWCELL, a Laravel/PHP/MySQL management system. Microsoft Azure Fundamentals (AZ-900), English B2. Open to remote internships and junior roles.*
+
 ## Sobre
 
 Estudante de **Análise e Desenvolvimento de Sistemas na FATEC Ministro Ralph** e técnico em **Desenvolvimento de Sistemas pelo SENAI Álvares Romi (2025)**. Construo sistemas web completos — do banco de dados à interface — com foco em resolver problema real de negócio, segurança e código mantível, sem complexidade desnecessária.
