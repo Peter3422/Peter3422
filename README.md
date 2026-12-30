@@ -44,16 +44,20 @@ Página de links da Pizza 1999, pizzaria onde trabalho: reúne os canais e acess
 **Stack:** Cloudflare
 
 ### [Savi Mare Sociale](https://github.com/Peter3422/PI-2-SEMESTRE)
-Projeto integrador acadêmico em equipe: plataforma web com login, cadastro e autenticação segura (`password_hash`/`password_verify`, consultas parametrizadas, sessões protegidas).
+Projeto integrador acadêmico em equipe, entregue nas Fases 1, 2 e 3 pelo Teams: plataforma web com login, cadastro e autenticação segura (`password_hash`/`password_verify`, consultas parametrizadas, sessões protegidas).
 **Stack:** PHP · HTML · CSS · JavaScript · SQL
 
 ### [Exercícios de C — FATEC](https://github.com/Peter3422/exercicios-c-fatec)
-Programas em C da graduação: cadastro, vendas, consultas e estoque com soluções didáticas e diretas.
+Programas em C da graduação, incluindo média e maior salário de N funcionários. **Trabalho Final de Algoritmos e Lógica com nota 10/10**: menu, vetores, funções, `struct`, busca e ordenação, em dupla com Eduardo Stoco.
 **Stack:** C
 
 ### [Engenharia de Software — FATEC](https://github.com/Peter3422/engenharia-software-fatec)
 Notebooks e estudos de engenharia de software da graduação.
 **Stack:** Python · Jupyter
+
+### Atividades da FATEC (Teams)
+Entregas da graduação em ADS: CRUD completo em PHP/MySQL, trabalho de Criptografia em Segurança da Informação (formatação ABNT), Projeto Integrador Savi Mare nas Fases 1–3, projeto final de Web II, atividades práticas de Algoritmos e Web I, laboratório de Hardware e protótipo de IHC.
+**Stack:** PHP · MySQL · C · HTML/CSS/JavaScript
 
 ### Urna Eletrônica Web
 Aplicação web que simula uma urna eletrônica: cadastro de candidatos e eleitores, autenticação, registro e gerenciamento de votos, apuração automática e CRUD com MySQL.
