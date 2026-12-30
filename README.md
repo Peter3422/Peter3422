@@ -87,6 +87,10 @@ Máquina virtual na Oracle Cloud Infrastructure com Linux (Ubuntu), administraç
 Site pessoal com projetos, formação e contato, publicado no Cloudflare e também no [GitHub Pages](https://peter3422.github.io/Portifolio/).
 **Stack:** HTML · CSS · JavaScript · Cloudflare · GitHub Pages
 
+### The Farmer Was Replaced — automação com matriz de funções
+Automação completa da fazenda no jogo The Farmer Was Replaced (linguagem quase idêntica a Python): uma matriz 12×12 em que cada célula guarda a função de cultivo daquele quadrado, e o drone percorre a fazenda em serpentina executando `matriz[y][x]()`. Trocar o cultivo de um quadrado é trocar uma letra no mapa.
+**Stack:** Python (linguagem do jogo) · automação · matrizes
+
 ## Certificações e cursos
 
 - Microsoft Azure Fundamentals (AZ-900)
