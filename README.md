@@ -95,6 +95,7 @@ Automação completa da fazenda no jogo The Farmer Was Replaced (linguagem quase
 ### Arduino no Tinkercad — estudos de eletrônica (2024)
 Circuitos e programas Arduino desenvolvidos no Tinkercad durante a formação técnica: **Genius/Simon** completo (4 botões, LEDs, buzzer, `random()`/`tone()`), piano eletrônico de 7 botões, semáforo duplo com dois Arduinos, fotoresistor (LDR) com leitura em lux no LCD, sensor de temperatura com LCD, relógio em display de 7 segmentos via I2C e estudos com DHT11. São 16 circuitos, cerca de 10 projetos únicos.
 **Stack:** Arduino · C/C++ embarcado · sensores · LCD · I2C *(circuitos privados no Tinkercad)*
+**Repositório:** https://github.com/Peter3422/arduino-tinkercad
 
 ## Certificações e cursos
 
